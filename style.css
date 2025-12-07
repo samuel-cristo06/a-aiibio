@@ -1,0 +1,287 @@
+/* ===== ESTILO GLOBAL ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --roxo: #4A036E;
+    --roxo-claro: #6E0FAF;
+    --gradiente: linear-gradient(135deg, #4A036E, #6E0FAF);
+}
+
+body {
+    margin: 0;
+    background: #f2f0f5;
+    font-family: 'Poppins', sans-serif;
+    animation: fadeIn 1s ease;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: var(--gradiente);
+    padding: 25px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 2px 10px #0004;
+    animation: slideDown 0.6s ease;
+}
+
+/* ===== CONTEINER ===== */
+.container {
+    width: 90%;
+    max-width: 420px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px #0002;
+    animation: fadeUp 0.9s ease;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: var(--roxo);
+    box-shadow: 0 0 8px #4a036e5b;
+}
+
+/* ===== BOTÕES ===== */
+button {
+    width: 100%;
+    padding: 14px;
+    background: var(--gradiente);
+    border: none;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px #4a036e78;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+    background: var(--gradiente);
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+    box-shadow: 0 2px 10px #0004;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    transform: scale(1.15);
+}
+
+/* ===== BANNER ===== */
+.banner {
+    width: 100%;
+    height: 230px;
+    background-size: cover;
+    background-position: center;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    animation: fadeIn 1.2s ease;
+}
+
+/* ===== CARDS ===== */
+.card {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px #0002;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 20px #0003;
+}
+
+/* ===== ANIMAÇÕES ===== */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-40px); }
+    to   { transform: translateY(0); } 
+
+} 
+
+img {
+box-shadow: 0.4px ;
+}
+
+img:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 px 10px #0003;
+    transition: 0.3s;
+}
+/* ====================== */
+/*  🎨 FOOTER PROFISSIONAL */
+/* ====================== */
+
+footer {
+    background: linear-gradient(135deg, #4B1248, #8B2F76);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: 40px;
+    border-radius: 12px 12px 0 0;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+}
+
+footer h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+footer p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+footer .social-links {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+footer .social-links a {
+    color: white;
+    font-size: 26px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer .social-links a:hover {
+    color: #FFD700;
+    transform: scale(1.2);
+}
+
+footer .copy {
+    margin-top: 20px;
+    opacity: 0.7;
+    font-size: 14px;
+}
+/* ===== ESTILO GLOBAL ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --roxo: #4A036E;
+    --gradiente: linear-gradient(135deg, #4A036E, #6E0FAF);
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f2f0f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 8px 20px #0002;
+    text-align: center;
+    animation: fadeUp 0.8s ease;
+}
+
+/* ===== FORM ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    text-align: left;
+    font-weight: 600;
+}
+
+input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: var(--roxo);
+    box-shadow: 0 0 8px #4a036e5b;
+}
+
+/* ===== BOTÃO ===== */
+button {
+    padding: 14px;
+    background: var(--gradiente);
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px #4a036e78;
+}
+
+/* ===== MENSAGEM ===== */
+#mensagem {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* ===== LINK ===== */
+a {
+    color: var(--roxo);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== ANIMAÇÕES ===== */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>AçaíBio - Início</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body onload="protegerPagina()">
+
+<!-- Importação correta do Firebase v9 -->
+<script type="module">
+import { protegerPagina, sair } from "./script.js";
+window.protegerPagina = protegerPagina;
+window.sair = sair;
+</script>
+
+<header><h1>AçaíBio</h1></header>
+
+<nav>
+    <a href="home.html">Início</a>
+    <a href="config.html">Configurações</a>
+    <a href="#" onclick="sair()">Sair</a>
+</nav>
+
+<!-- IMAGEM DO BANNER -->
+<div class="banner" style="background-image: url('assets/111aça.jpeg');"></div>
+
+<!-- BOAS-VINDAS -->
+<div class="card">
+    <h2>Bem-vindo(a) ao AçaíBio!</h2>
+    <p>Aqui você encontra informações sobre o melhor do açaí!</p>
+</div>
+
+<!-- IMAGENS ADICIONAIS -->
+<div class="card">
+    <h3>📸 Imagens do Açaí</h3>
+    <img src="assets/acai1.jpg" style="width:100%; border-radius:10px; margin-bottom:10px;">
+    <img src="assets/acai2.jpg" style="width:100%; border-radius:10px; margin-bottom:10px;">
+    <img src="assets/acai3.jpg" style="width:100%; border-radius:10px;">
+</div>
+
+<!-- BENEFÍCIOS -->
+<div class="card">
+    <h3>💜 Benefícios do Açaí</h3>
+    <ul>
+        <li><strong>Altíssimo poder antioxidante</strong><br>
+            O açaí é rico em antocianinas, que combatem radicais livres e retardam o envelhecimento.
+            <br>✔ Protege a pele
+            <br>✔ Melhora a saúde das células
+            <br>✔ Ajuda a prevenir inflamações
+        </li><br>
+
+        <li><strong>Fonte natural de energia</strong><br>
+            Rico em gorduras boas, fibras e carboidratos naturais.
+            <br>✔ Perfeito pré-treino
+            <br>✔ Aumenta disposição
+            <br>✔ Melhora o rendimento físico
+        </li><br>
+
+        <li><strong>Faz bem para o coração</strong><br>
+            Contém ômega 6 e ômega 9.
+            <br>✔ Controla colesterol
+            <br>✔ Reduz triglicerídeos
+            <br>✔ Melhora circulação sanguínea
+        </li><br>
+
+        <li><strong>Fortalece o sistema imunológico</strong><br>
+            Possui vitamina C, zinco e compostos bioativos.
+        </li>
+    </ul>
+</div>
+
+<!-- PROCESSO DO AÇAÍ -->
+
+    <h3>🛠️ Como o Açaí é Produzido – Do Caroço ao Litro</h3>
+    <p>O processo de produção do açaí é 100% natural e segue várias etapas até chegar ao litro vendido nas lojas. Veja como funciona:</p>
+
+    <ol>
+        <li><strong> Colheita</strong><br>
+            Os cachos de açaí são colhidos manualmente por trabalhadores chamados “peconheiros”, que sobem nos açaizeiros com grande habilidade.
+        </li><img src="assets/aça11.jpg" style="width:25%; border-radius:10px; margin-top:10px;">
+</div>
+
+        <li><strong> Limpeza e Seleção</strong><br>
+            As frutas são lavadas em água corrente para remover folhas, sujeiras e frutos verdes.
+        </li>
+        <img src="assets/açai2.jpg" style="width:25%; border-radius:10px; margin-top:10px;">
+</div>
+    
+
+        <li><strong> Despolpamento</strong><br>
+            O açaí é colocado em uma máquina chamada “batedeira”, que raspa a polpa sem quebrar o caroço.
+        </li>
+        <img src="assets/açai5.jpg" style="width:25%; border-radius:10px; margin-top:10px;">
+</div>
+
+
+        <li><strong> Filtragem</strong><br>
+            A polpa batida é peneirada para separar totalmente a parte líquida do caroço.
+        </li>
+        <img src="assets/açai3.jpg" style="width:25%; border-radius:10px; margin-top:10px;">
+</div>
+
+
+        <li><strong> Padronização</strong><br>
+            A mistura é ajustada para atingir a textura desejada: grosso, médio ou fino.
+        </li>
+        <img src="assets/açai6.jpg" style="width:25%; border-radius:10px; margin-top:10px;">
+</div>
+
+
+        <li><strong> Envase</strong><br>
+            A polpa é colocada em litros, potes ou sacos, pronta para ser congelada ou enviada ao comércio.
+        </li>
+        <img src="assets/açai7.jpg" style="width:25%; border-radius:10px; margin-top:10px;" >
+</div>
+<li><strong>Resultado:</strong>
+         Um açaí fresco, seguro e saboroso, pronto para consumo!</li>
+
+  <img src="assets/açai4.jpg" style="width:25%; border-radius:10px; margin-top:10px;">
+</div>
+    </ol>
+    <footer>
+    <h3>📞 Entre em Contato</h3>
+    <p>Fale com nossa equipe para dúvidas, sugestões ou parcerias.</p>
+
+    <div class="social-links">
+        <a href="https://wa.me/5591993488187" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="samuelmendonca2006@gmail.com">
+            <i class="fas fa-envelope"></i>
+        </a>
+
+        <a href="https://instagram.com/acaibio_oficial" target="_blank">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+
+    <p class="copy">© 2025 AçaíBio - Todos os direitos reservados.</p>
+</footer>
+
+
+
+
+</body>
+</html>
